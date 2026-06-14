@@ -9,7 +9,7 @@ Both versions feature an AI opponent, **DotMaster**, powered by the **Minimax al
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure:
 
 ```
 DotMaster-Game/
@@ -26,13 +26,13 @@ DotMaster-Game/
 
 ---
 
-## 🎮 About the Game
+## About the Game:
 
 Dots & Boxes is a classic pencil-and-paper game played on a grid of dots. I used to play it with my friends in my childhood (core memory). So, i thought of making a desktop version of it as a project. Players take turns drawing a line between two adjacent dots. Whenever a player completes the fourth side of a box, they claim that box and get an extra turn. The player with the most completed boxes when the grid is full wins.
 
 ---
 
-## 🖥️ 1. GUI Version (SFML)
+## 1. GUI Version (SFML):
 
 The main version of the project, located in the repo root (`main.cpp`).
 
@@ -49,7 +49,7 @@ The main version of the project, located in the repo root (`main.cpp`).
 - **Live Scoreboard:** displays player names, current scores, and whose turn it is
 - **Gameplay Rules:** extra-turn on box completion, move validation (no overwriting existing lines), automatic win detection
 
-### AI — DotMaster
+### AI (DotMaster)
 - Uses the **Minimax algorithm** with **depth-limited search** (2–3 ply) for a balance of challenge and performance
 - Evaluation function: `score = AI_boxes - Human_boxes`
 - Strategy:
@@ -74,7 +74,7 @@ The main version of the project, located in the repo root (`main.cpp`).
 
 ---
 
-## 💻 2. Console Version
+## 2. Console Version:
 
 A simplified, text-based implementation located in `ConsoleVersion/main.cpp`. This version demonstrates the **same core game logic and AI** without requiring any graphics library — making it lightweight, portable, and easy to compile on any system with a standard C++ compiler.
 
@@ -138,7 +138,7 @@ HOW TO INPUT A MOVE:
 
 ---
 
-## 🧱 Object-Oriented Design
+## Object-Oriented Design
 
 This project was built to demonstrate core OOP principles:
 
@@ -152,7 +152,7 @@ This project was built to demonstrate core OOP principles:
 
 ---
 
-## 📥 Downloading the Ready-to-Play Build
+## Downloading the Ready-to-Play Build
 
 If you just want to **play the game** without setting up Visual Studio or SFML:
 
@@ -163,7 +163,7 @@ If you just want to **play the game** without setting up Visual Studio or SFML:
 
 ---
 
-## 👥 Team
+## Team:
 
 | Name | Role |
 |---|---|
